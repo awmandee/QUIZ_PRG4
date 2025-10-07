@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Kasir</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fce4ec;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .form-container {
+            background: #fff;
+            padding: 30px 100px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 300px;
+        }
+
+        .radio-group {
+          display: flex;
+          flex-direction: column;
+          margin-bottom: 10px;
+        }
+
+        .form-container h2 {
+            color: #e52c8c;
+            margin-bottom: 20px;
+        }
+        /* label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #555;
+    } */
+
+    input[type="text"], input[type="number"], input[type="email"]{
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #ff69b4;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+
+    button:hover {
+      background-color: #d63384;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Form Kasir</h2>
+    <form>
+      <label for="nama">Nama Customer</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama" required>
+
+        <!-- ini radio button -->
+      <div class="radio-group">
+      <div>
+        <label for="nama">Status Customer</label><br>
+        <input type="radio" id="nonMember" name="nonMember" value="Non Member" required>
+        <label for="nonMember">Non Member</label>
+    </div>
+
+    <div>
+      <input type="radio" id="member" name="member" value="Member" required>
+      <label for="Member">Member Discount 5%</label>
+    </div>
+  </div>
+<br>
+<!-- batesnya sampe siiini -->
+
+
+
+<!-- pilih barang -->
+  <label for="pekerjaan">Pilih Barang</label><br>
+<select id="pekerjaan" name="pekerjaan" required>
+  <option value="">Pilih...</option>
+  <option value="pensil">1. Pensil</option>
+  <option value="buku">2. Buku</option>
+  <option value="ballpoint">3. Ballpoint</option>
+</select>
+<br>
+<br>
+
+<!-- harga satuan -->
+    <label for="harga">Harga Satuan</label>
+    <input type="text" id="harga" name="harga" required>
+
+    <!-- Jumlah barang -->
+    <label for="jumlah">Jumlah</label>
+    <input type="number" id="jumlah" name="jumlah" required>
+
+    <!-- subtotal -->
+    <label for="subtotal">Sub Total</label>
+    <input type="text" id="subtotal" name="subtotal" required>
+
+     <!-- Diskon -->
+    <label for="diskon">Diskon</label>
+    <input type="text" id="diskon" name="diskon" required>
+
+     <!-- Total -->
+    <label for="total">Total</label>
+    <input type="text" id="" name="" required>
+
+<div class="btn-group">
+               <button type="submit" class="btn-submit">Simpan Transaksi</button>
+            </div>
+    </form>
+  </div>
+</body>
+</html>
+    
+</head>
+<body>
+    
+</body>
+</html>
